@@ -12,14 +12,14 @@
     "src": "assets/madison-food-map.jpg", "w": 1400, "h": 875,
     "alt": "Madison Eats: a grid of photo cards for restaurants, each with an overall score, its rank within its cuisine and a few highlights"
   },
-  "hook": "<span class=\"count\" data-to=\"2292\">2,292</span> places to eat in Dane County, scored from six rating sources, with the delivery apps that carry each one.",
+  "hook": "<span class=\"count\" data-to=\"2267\">2,267</span> places to eat in Dane County, scored from six rating sources, with the delivery apps that carry each one.",
   "links": [["Live site", "https://food.madisonstudents.com/"], ["Source", "https://github.com/WEBGRS/madison-food-map"]],
   "built": "Python collectors, vanilla JS, Leaflet, Cloudflare Workers",
   "pages": [
     {
       "notes": [
         "Photo cards, a map and a delivery-app tab, searchable in English or Chinese, with filters for cuisine, occasion and open now. Each place shows highlights such as its rank within its cuisine.",
-        "<span class=\"count\" data-to=\"1160\">1,160</span> places can be ordered on at least one app: DoorDash 859, Uber Eats 817, Grubhub 539, EatStreet 274, Toast 182."
+        "<span class=\"count\" data-to=\"1165\">1,165</span> places can be ordered on at least one app: DoorDash 886, Uber Eats 844, Grubhub 557, EatStreet 260, Toast 161."
       ]
     },
     {
@@ -35,11 +35,11 @@
     {
       "title": "What the data says",
       "notes": [
-        "The sources agree only loosely. Rank correlations between pairs of sources run from 0.26 to 0.61 for the same places, and Uber Eats and Toast are uncorrelated. The score gives a source more weight when it agrees with the others.",
-        "Checked against a signal left out of the score, a random award winner outranks a random non-winner 66% of the time with the award bonus removed (168 winners)."
+        "The sources agree only loosely. Rank correlations between pairs of sources run from 0.24 to 0.64 for the same places, and Uber Eats and Toast agree least. The score gives a source more weight when it agrees with the others.",
+        "Checked against a signal left out of the score, a random award winner outranks a random non-winner 65% of the time with the award bonus removed (164 winners)."
       ],
       "fig": "madison-food-map-agreement",
-      "caption": "Rank correlation of star ratings between pairs of sources, over the 2,292 places shown. n is the number of places rated on both."
+      "caption": "Rank correlation of star ratings between pairs of sources, over the 2,267 places shown. n is the number of places rated on both."
     }
   ],
   "stack": ["Leaflet", "Cloudflare Workers", "Cloudflare Turnstile", "OpenStreetMap", "Esri World Imagery", "Public Health Madison & Dane County"],
